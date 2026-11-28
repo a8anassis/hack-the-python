@@ -13,5 +13,5 @@ minutes = hours * MINUTES_PER_HOUR
 seconds = hours * SECONDS_PER_HOUR
 
 # Εκτύπωση αποτελεσμάτων
-print(f"{hours} ώρες ισούνται με {minutes} λεπτά και {seconds} δευτερόλεπτα.")
+print(f"{hours} ώρες ισούνται με {minutes:,} λεπτά και {seconds:,} δευτερόλεπτα.")
 
