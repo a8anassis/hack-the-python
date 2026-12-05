@@ -10,7 +10,7 @@ temperature = int(input("Εισάγετε τη θερμοκρασία: "))
 
 # Επεξεργασία δεδομένων
 is_raining = answer == "ναι"
-is_snowing = is_raining and temperature < 0
+is_snowing = is_raining and (temperature < 0)
 
 # Εκτύπωση αποτελεσμάτων
 print(f"Χιονίζει: {is_snowing}")
